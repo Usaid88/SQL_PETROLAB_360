@@ -1,0 +1,91 @@
+request_id,client_id,request_date,product_type,requested_tests,priority,required_by_date,request_status,remarks
+1,54,2026-01-05,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Urgent,2026-01-08,Completed,
+2,30,2026-01-09,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-01-18,Completed,Customer complaint investigation
+3,33,2026-01-10,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Normal,2026-01-21,Completed,Supplier acceptance test
+4,1,2026-01-14,PMG,Density @ 15C; Distillation T90; Total Sulfur,Normal,2026-01-19,Completed,Pre-shipment quality check
+5,33,2026-01-14,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Routine,2026-01-25,Completed,Routine quarterly monitoring
+6,14,2026-01-17,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Urgent,2026-01-19,Completed,Tank cleaning follow-up
+7,31,2026-01-23,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Normal,2026-02-02,Cancelled,Cancelled by client before sample dispatch
+8,47,2026-01-31,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-02-06,Completed,Dispute resolution sample
+9,41,2026-02-02,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Normal,2026-02-08,Completed,Supplier acceptance test
+10,9,2026-02-02,PMG,Density @ 15C; Distillation T90; Total Sulfur,Normal,,Completed,
+11,51,2026-02-23,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-03-01,Completed,
+12,27,2026-02-24,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Normal,2026-03-05,Completed,Storage stability check
+13,12,2026-02-25,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Routine,2026-03-05,Completed,Storage stability check
+14,35,2026-02-26,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Urgent,2026-02-27,Completed,
+15,27,2026-02-27,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Routine,2026-03-10,Completed,Dispute resolution sample
+16,12,2026-02-27,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur,Urgent,2026-03-01,Completed,Storage stability check
+17,4,2026-03-16,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Normal,2026-03-28,Completed,
+18,22,2026-03-17,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-03-24,Completed,Supplier acceptance test
+19,8,2026-03-26,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Routine,2026-04-06,Completed,
+20,35,2026-03-27,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Normal,2026-04-04,Completed,
+21,29,2026-04-03,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Normal,,Completed,Customer complaint investigation
+22,44,2026-04-04,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Urgent,2026-04-05,Completed,Pre-shipment quality check
+23,44,2026-04-13,Kerosene,Density @ 15C; Flash Point; Total Sulfur,,2026-04-25,Completed,
+24,51,2026-04-13,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Routine,2026-04-18,Cancelled,Cancelled by client before sample dispatch
+25,5,2026-04-17,Kerosene,Density @ 15C; Flash Point; Total Sulfur,Normal,2026-04-29,Completed,Pre-shipment quality check
+26,38,2026-04-19,Kerosene,Density @ 15C; Flash Point; Total Sulfur,Normal,2026-04-28,Completed,
+27,55,2026-04-19,PMG,Density @ 15C; Distillation T90; Total Sulfur,Normal,2026-04-30,Completed,Storage stability check
+28,16,2026-04-21,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Normal,2026-05-03,Completed,New supplier qualification
+29,18,2026-04-26,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Normal,2026-05-07,Completed,Dispute resolution sample
+30,28,2026-04-28,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Normal,2026-05-08,Completed,Supplier acceptance test
+31,49,2026-05-02,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-05-07,Completed,Annual contract verification
+32,23,2026-05-03,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-05-14,Completed,
+33,4,2026-05-10,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Routine,2026-05-20,Completed,
+34,13,2026-05-12,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Normal,2026-05-20,Cancelled,Cancelled by client before sample dispatch
+35,37,2026-05-15,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Urgent,,Completed,
+36,20,2026-05-16,PMG,Density @ 15C; Distillation T90; Total Sulfur,Routine,2026-05-26,Completed,Storage stability check
+37,58,2026-05-19,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur,Normal,2026-05-26,Completed,
+38,25,2026-05-20,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Urgent,2026-05-21,Completed,
+39,33,2026-05-21,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Routine,,Completed,
+40,34,2026-05-24,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur,Normal,2026-06-03,Completed,Supplier acceptance test
+41,45,2026-06-02,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-06-08,Completed,Customer complaint investigation
+42,41,2026-06-03,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur,Normal,2026-06-15,Completed,Pre-shipment quality check
+43,52,2026-06-05,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Routine,,Completed,Pre-shipment quality check
+44,2,2026-06-06,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-06-15,Completed,New supplier qualification
+45,11,2026-06-06,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-06-14,Completed,
+46,11,2026-06-11,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Normal,2026-06-22,Completed,Routine quarterly monitoring
+47,21,2026-06-20,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Routine,2026-06-30,Completed,Tank cleaning follow-up
+48,36,2026-06-21,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Normal,,Completed,
+49,42,2026-06-30,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,,2026-07-08,Completed,
+50,40,2026-07-02,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Normal,2026-07-09,Completed,Tank cleaning follow-up
+51,60,2026-07-05,PMG,Density @ 15C; Distillation T90; Total Sulfur,Normal,2026-07-14,Completed,
+52,36,2026-07-07,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Routine,2026-07-15,Completed,
+53,46,2026-07-08,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Urgent,2026-07-10,Completed,Dispute resolution sample
+54,30,2026-07-13,PMG,Density @ 15C; Distillation T90; Total Sulfur,Normal,2026-07-21,Completed,Routine quarterly monitoring
+55,10,2026-07-13,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Urgent,2026-07-15,Completed,Annual contract verification
+56,32,2026-07-16,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Urgent,2026-07-17,Completed,
+57,20,2026-07-16,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-07-28,Completed,
+58,53,2026-07-21,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point; Water by Distillation,Normal,2026-07-26,Completed,
+59,25,2026-07-26,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Normal,2026-08-04,Cancelled,Cancelled by client before sample dispatch
+60,45,2026-07-31,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-08-11,Completed,
+61,5,2026-08-01,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-08-07,Completed,Pre-shipment quality check
+62,39,2026-08-09,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Urgent,2026-08-11,Completed,Supplier acceptance test
+63,19,2026-08-14,Kerosene,Density @ 15C; Flash Point; Total Sulfur,Normal,2026-08-21,Completed,Supplier acceptance test
+64,8,2026-08-15,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Normal,2026-08-26,Completed,Customer complaint investigation
+65,48,2026-08-17,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-08-23,Completed,New supplier qualification
+66,17,2026-08-21,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur,Urgent,2026-08-23,Completed,Annual contract verification
+67,31,2026-08-24,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Urgent,2026-08-26,Completed,
+68,13,2026-08-27,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Routine,2026-09-04,Completed,
+69,59,2026-08-30,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-09-06,Completed,
+70,59,2026-09-05,PMG,Density @ 15C; Distillation T90; Total Sulfur,Routine,2026-09-11,Completed,Routine quarterly monitoring
+71,60,2026-09-09,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Urgent,2026-09-12,Completed,Supplier acceptance test
+72,7,2026-09-11,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Normal,2026-09-20,Completed,Routine quarterly monitoring
+73,6,2026-09-13,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Normal,2026-09-23,Cancelled,Cancelled by client before sample dispatch
+74,18,2026-09-13,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Routine,2026-09-24,Completed,
+75,15,2026-09-21,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,,Completed,Tank cleaning follow-up
+76,5,2026-09-25,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-10-01,Cancelled,Cancelled by client before sample dispatch
+77,24,2026-09-26,Kerosene,Density @ 15C; Flash Point; Total Sulfur; Smoke Point,Normal,2026-10-06,In Progress,
+78,3,2026-09-27,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-10-08,In Progress,
+79,57,2026-10-19,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Water by Distillation,Normal,2026-10-25,In Progress,Customer complaint investigation
+80,60,2026-10-25,PMG,Density @ 15C; Distillation T90; Total Sulfur,Urgent,2026-10-26,In Progress,New supplier qualification
+81,38,2026-10-27,PMG,Density @ 15C; Distillation T90; Total Sulfur,Urgent,2026-10-29,In Progress,
+82,1,2026-10-30,PMG,Density @ 15C; Distillation T90; Total Sulfur,Urgent,2026-10-31,In Progress,Pre-shipment quality check
+83,26,2026-11-04,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Normal,2026-11-10,In Progress,
+84,15,2026-11-05,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-11-10,In Progress,Annual contract verification
+85,50,2026-11-06,Furnace Oil,Density @ 15C; Kinematic Viscosity @ 50C; Flash Point; Total Sulfur; Pour Point,Urgent,2026-11-07,Pending,Supplier acceptance test
+86,14,2026-11-08,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Normal,2026-11-13,Pending,Storage stability check
+87,10,2026-11-14,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur,Normal,2026-11-20,Pending,New supplier qualification
+88,15,2026-11-17,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index,Routine,2026-11-25,Pending,Annual contract verification
+89,56,2026-11-18,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Water Content,Urgent,2026-11-19,Pending,
+90,43,2026-11-28,HSD,Density @ 15C; Kinematic Viscosity @ 40C; Flash Point; Total Sulfur; Cetane Index; Water Content,Routine,2026-12-03,Pending,Supplier acceptance test

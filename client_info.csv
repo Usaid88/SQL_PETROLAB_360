@@ -1,0 +1,61 @@
+client_id,client_name,industry,client_type,city,address,contact_person,contact_number,registration_date
+1,Ironbridge Transport Services Ltd,Transport,Public Limited,Islamabad,,Mehwish Abbasi,0343-7910488,2025-03-03
+2,Imperial Steel Mills & Co.,Steel,Partnership,Multan,"Plot 95-H, Bosan Road Industrial Zone",Rizwan Zaidi,0317-4879079,2016-11-02
+3,Ruby Fuel Distributors (Pvt) Ltd,Oil Marketing,Private Limited,Karachi,"Plot 180-B, SITE Industrial Area",Amna Hashmi,0346-3082724,2023-10-12
+4,Karakoram Textile Mills (Pvt) Ltd,Textile,Private Limited,Hyderabad,"Plot 35-D, Kotri SITE Area",Haider Soomro,0326-3081157,2025-07-09
+5,Orion Aviation Support Ltd,Aviation Services,Public Limited,Karachi,"Plot 31-F, SITE Industrial Area",Imtiaz Sheikh,0327-7046478,
+6,Lyari Marine Fuels (Pvt) Ltd,Marine Bunkering,Private Limited,Gujranwala,"Plot 52-E, GT Road Industrial Zone",Shahid Hashmi,0339-7443098,2023-05-29
+7,Makran Energy Systems Ltd,Power Generation,Public Limited,Karachi,"Plot 23-F, North Karachi Industrial Area",Sobia Niazi,0338-4190575,2017-01-21
+8,Stonefield Dairy Products (Pvt) Ltd,Food Processing,Private Limited,Hyderabad,"Plot 12-A, Kotri SITE Area",Tariq Soomro,0324-3964858,2021-06-15
+9,Apex Transport Services Ltd,Transport,Public Limited,Gwadar,"Plot 33-B, Gwadar Port Area",Mehwish Javed,0340-2956477,2025-03-09
+10,Granite Cargo Carriers (Pvt) Ltd,Logistics,Private Limited,Hyderabad,"Plot 18-G, Kotri SITE Area",Waqar Aslam,0347-2209716,2018-12-19
+11,Cholistan Agro Industries Ltd,Agriculture,Public Limited,Peshawar,"Plot 98-C, Peshawar Industrial Zone",Farhan Mirza,0340-3884342,2022-07-11
+12,Sutlej Spinning Mills (Pvt) Ltd,Textile,Private Limited,Karachi,"Plot 40-C, Port Qasim Zone",Kiran Rana,0328-8225970,2025-05-08
+13,Unity Cement (Pvt) Ltd,Cement,Private Limited,Hyderabad,"Plot 65-B, Kotri SITE Area",Amna Shah,0346-2846452,2024-11-14
+14,Nova Energy Marketing (Pvt) Ltd,Oil Marketing,Private Limited,Lahore,"Plot 33-H, Ferozepur Road Industrial Zone",Ayesha Bhatti,0306-4735092,
+15,Sapphire Constructors (Pvt) Ltd,Construction,Private Limited,Hyderabad,"Plot 40-G, Kotri SITE Area",Farhan Jamil,0312-1478985,2022-07-20
+16,Prime Freight Lines (Pvt) Ltd,Logistics,Private Limited,Peshawar,"Plot 39-A, Hayatabad Industrial Estate",Shahid Soomro,0338-7782315,2017-05-04
+17,Heritage Spinning Mills (Pvt) Ltd,Textile,Private Limited,Karachi,"Plot 179-D, SITE Industrial Area",Saima Yousuf,0341-7962722,2021-09-24
+18,Harbor Cement Ltd,Cement,Public Limited,Rawalpindi,"Plot 97-H, Rawat Industrial Estate",Nadeem Sheikh,0306-7475637,2018-06-10
+19,Zarghun Agro Industries Ltd,Agriculture,Public Limited,Islamabad,"Plot 171-A, I-9 Industrial Area",,0340-8172886,2016-11-04
+20,Cedar Aviation Support (Pvt) Ltd,Aviation Services,Private Limited,Karachi,"Plot 120-H, Port Qasim Zone",Rizwan Tariq,0305-8288697,2017-08-30
+21,Bolan Petroleum Traders Ltd,Oil Marketing,Public Limited,Quetta,"Plot 12-E, Quetta Industrial Estate",Naveed Aslam,0324-5527465,2021-12-19
+22,Hunza Constructors (Pvt) Ltd,Construction,Private Limited,Islamabad,"Plot 65-E, I-10 Industrial Area",Mahnoor Abbasi,0341-5771939,2021-12-13
+23,Crown Transport Services Ltd,Transport,Public Limited,Karachi,"Plot 92-F, Port Qasim Zone",Asad Yousuf,0307-1629989,2019-01-23
+24,Qasim Chemicals (Pvt) Ltd,Chemicals,Private Limited,Sialkot,"Plot 168-A, Wazirabad Road Zone",Tariq Rizvi,0309-9074523,2020-11-07
+25,Summit Cement & Co.,Cement,Partnership,Peshawar,"Plot 42-D, Peshawar Industrial Zone",Hassan Ali,0311-7764755,2020-05-25
+26,Jade Mining Company (Pvt) Ltd,Mining,Private Limited,Peshawar,"Plot 78-E, Peshawar Industrial Zone",Danyal Shah,,2024-10-11
+27,Northstar Minerals (Pvt) Ltd,Mining,Private Limited,Lahore,"Plot 177-H, Sundar Industrial Estate",Maryam Farooq,0322-5314172,2019-04-09
+28,Redstone Mining Company & Co.,Mining,Partnership,Lahore,"Plot 133-H, Kot Lakhpat Industrial Area",Tariq Ali,0319-3260922,2019-04-08
+29,Vanguard Spinning Mills Ltd,Textile,Public Limited,Multan,"Plot 151-B, Multan Industrial Estate",Adnan Cheema,0320-9833326,2016-12-13
+30,Horizon Ground Services & Co.,Aviation Services,Partnership,Karachi,"Plot 18-A, Korangi Industrial Area",Mehwish Farooq,,2018-05-30
+31,Royal Constructors Ltd,Construction,Public Limited,Lahore,"Plot 74-D, Sundar Industrial Estate",Tariq Nadeem,0301-7961138,2018-03-14
+32,Gwadar Marine Fuels (Pvt) Ltd,Marine Bunkering,Private Limited,Sukkur,"Plot 81-G, Rohri Industrial Zone",Owais Javed,0302-4886667,2018-01-12
+33,Margalla Agro Industries Ltd,Agriculture,Public Limited,Faisalabad,"Plot 129-E, Jaranwala Road Industrial Zone",Hina Mehmood,0344-4988960,2021-05-06
+34,Meridian Paper Mills & Co.,Paper & Packaging,Partnership,Quetta,,Iqra Jamil,0317-5314821,2017-09-09
+35,Sigma Textile Mills & Co.,Textile,Partnership,Karachi,"Plot 110-E, North Karachi Industrial Area",Fahad Tariq,0338-4313147,2020-04-08
+36,Omega Spinning Mills (Pvt) Ltd,Textile,Private Limited,Multan,"Plot 171-B, Multan Industrial Estate",Saima Rana,0318-4107439,2024-12-04
+37,Pearl Freight Lines (Pvt) Ltd,Logistics,Private Limited,Karachi,"Plot 147-D, SITE Industrial Area",Waqar Khan,0344-5883554,2023-10-28
+38,Delta Fuel Distributors & Co.,Oil Marketing,Partnership,Rawalpindi,"Plot 76-E, Westridge Industrial Zone",Huma Malik,0326-4500135,2017-07-26
+39,Kohistan Marine Fuels Ltd,Marine Bunkering,Public Limited,Peshawar,"Plot 124-F, Hayatabad Industrial Estate",Zainab Rauf,0334-9096365,2018-08-17
+40,Bluewater Fleet Operators (Pvt) Ltd,Transport,Private Limited,Lahore,"Plot 146-A, Ferozepur Road Industrial Zone",Nadeem Qureshi,0338-5679381,2019-03-23
+41,Polaris Textile Mills Ltd,Textile,Public Limited,Karachi,"Plot 100-F, Port Qasim Zone",Amna Iqbal,0330-4560840,2016-08-07
+42,Titan Steel Works (Pvt) Ltd,Steel,Private Limited,Lahore,"Plot 26-B, Ferozepur Road Industrial Zone",Danyal Mirza,0304-1877905,2024-07-11
+43,Pinnacle Bus Services (Pvt) Ltd,Transport,Private Limited,Hyderabad,,Danyal Zaidi,0316-7858526,2017-04-07
+44,Falcon Agro Industries & Co.,Agriculture,Partnership,Gujranwala,"Plot 66-A, GT Road Industrial Zone",Salman Bhatti,0321-1245988,2016-08-07
+45,Alpha Agro Industries & Co.,Agriculture,Partnership,Islamabad,,Owais Aslam,0342-8332545,
+46,Evergreen Industrial Gases (Pvt) Ltd,Chemicals,Private Limited,Hyderabad,"Plot 1-H, Kotri SITE Area",Asad Hussain,0319-3669907,2023-09-30
+47,Silverline Farms & Co.,Agriculture,Partnership,Multan,"Plot 10-G, Bosan Road Industrial Zone",Khalid Lodhi,0326-6406593,2025-03-03
+48,Emerald Fuel Distributors (Pvt) Ltd,Oil Marketing,Private Limited,Karachi,"Plot 124-A, Port Qasim Zone",Adnan Ansari,0312-5890560,2018-12-08
+49,Liberty Constructors Ltd,Construction,Public Limited,Lahore,"Plot 137-B, Kot Lakhpat Industrial Area",Mahnoor Shah,0320-8519489,2020-06-07
+50,Riverside Marine Fuels (Pvt) Ltd,Marine Bunkering,Private Limited,Faisalabad,"Plot 31-C, Jaranwala Road Industrial Zone",Shahid Malik,0340-5354962,2021-01-24
+51,Eagle Energy Systems Ltd,Power Generation,Public Limited,Karachi,"Plot 126-H, SITE Industrial Area",Ayesha Ali,0301-8140521,2020-10-02
+52,Atlas Industrial Gases (Pvt) Ltd,Chemicals,Private Limited,Karachi,,Zainab Raza,0348-2937815,2025-04-03
+53,Sunrise Textile Mills (Pvt) Ltd,Textile,Private Limited,Karachi,"Plot 34-A, SITE Industrial Area",Mahnoor Iqbal,0341-6858320,2022-12-24
+54,Ravi Ground Services (Pvt) Ltd,Aviation Services,Private Limited,Bahawalpur,"Plot 62-A, Bahawalpur Industrial Estate",Farah Cheema,0313-7841756,2024-03-09
+55,Zephyr Energy Marketing Ltd,Oil Marketing,Public Limited,Gujranwala,"Plot 102-D, Gujranwala Industrial Estate",Iqra Hashmi,0333-4262879,2016-12-16
+56,Swat Freight Lines (Pvt) Ltd,Logistics,Private Limited,Faisalabad,"Plot 44-E, Jaranwala Road Industrial Zone",Huma Rana,0316-5210859,2018-06-26
+57,Chenab Fuel Distributors & Co.,Oil Marketing,Partnership,Lahore,"Plot 93-B, Sundar Industrial Estate",Fahad Mirza,0339-3610247,2025-04-07
+58,Southwind Spinning Mills Ltd,Textile,Public Limited,Islamabad,"Plot 42-F, I-9 Industrial Area",Yasir Abbasi,0336-5339907,2017-01-30
+59,Thar Chemicals & Co.,Chemicals,Partnership,Gwadar,"Plot 100-C, Gwadar Free Zone",Rehan Mirza,0326-5342337,2020-03-13
+60,Golden Gate Transport Services (Pvt) Ltd,Transport,Private Limited,Peshawar,"Plot 77-G, Hayatabad Industrial Estate",Rizwan Aslam,0303-4515420,2018-11-18

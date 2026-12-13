@@ -1,0 +1,401 @@
+result_id,sample_id,client_id,request_id,test_name,test_method,result_value,result_unit,spec_min,spec_max,spec_range,test_date,analyst_name,result_status,remarks
+1,1,54,1,Density @ 15C,ASTM D4052,833.8,kg/m3,820,860,820 - 860,2026-01-11,,Within Range,
+2,1,54,1,Kinematic Viscosity @ 40C,ASTM D445,2.89,mm2/s,2.0,4.5,2 - 4.5,2026-01-11,Imran Qureshi,Within Range,
+3,1,54,1,Flash Point,ASTM D93,78.7,degC,54,,>= 54,2026-01-09,Ayesha Khan,Within Range,
+4,1,54,1,Total Sulfur,ASTM D4294,0.009,wt%,,0.05,<= 0.05,2026-01-09,Bilal Ahmed,Within Range,
+5,2,30,2,Density @ 15C,ASTM D4052,835.2,kg/m3,820,860,820 - 860,2026-01-13,Ayesha Khan,Within Range,
+6,2,30,2,Kinematic Viscosity @ 40C,ASTM D445,2.41,mm2/s,2.0,4.5,2 - 4.5,2026-01-14,Usman Tariq,Within Range,
+7,2,30,2,Flash Point,ASTM D93,63.3,degC,54,,>= 54,2026-01-14,Usman Tariq,Within Range,Repeat run confirmed
+8,2,30,2,Total Sulfur,ASTM D4294,0.024,wt%,,0.05,<= 0.05,2026-01-14,Nadia Hussain,Within Range,
+9,3,33,3,Density @ 15C,ASTM D4052,819.0,kg/m3,820,860,820 - 860,2026-01-17,Bilal Ahmed,Out of Range,Client notified of deviation
+10,3,33,3,Kinematic Viscosity @ 40C,ASTM D445,2.96,mm2/s,2.0,4.5,2 - 4.5,2026-01-17,Bilal Ahmed,Within Range,
+11,3,33,3,Flash Point,ASTM D93,76.5,degC,54,,>= 54,2026-01-15,Bilal Ahmed,Within Range,
+12,3,33,3,Total Sulfur,ASTM D4294,0.045,wt%,,0.05,<= 0.05,2026-01-13,Ayesha Khan,Within Range,
+13,3,33,3,Water Content,ASTM D6304,43,mg/kg,,200,<= 200,2026-01-17,Rabia Anwar,Within Range,
+14,4,1,4,Density @ 15C,ASTM D4052,748.3,kg/m3,715,780,715 - 780,2026-01-21,Hamza Raza,Within Range,
+15,4,1,4,Distillation T90,ASTM D86,174.7,degC,,190,<= 190,2026-01-21,Hamza Raza,Within Range,
+16,4,1,4,Total Sulfur,ASTM D4294,0.06,wt%,,0.05,<= 0.05,2026-01-19,,Out of Range,Client notified of deviation
+17,5,33,5,Density @ 15C,ASTM D4052,788.4,kg/m3,775,840,775 - 840,2026-01-20,Sana Malik,Within Range,
+18,5,33,5,Flash Point,ASTM D93,46.5,degC,38,,>= 38,2026-01-20,Imran Qureshi,Within Range,
+19,5,33,5,Total Sulfur,ASTM D4294,0.375,wt%,,0.3,<= 0.3,2026-01-20,Usman Tariq,Out of Range,Client notified of deviation
+20,5,33,5,Smoke Point,ASTM D1322,24.2,mm,19,,>= 19,2026-01-20,Sana Malik,Within Range,
+21,6,14,6,Density @ 15C,ASTM D4052,811.8,kg/m3,775,840,775 - 840,2026-01-25,Hamza Raza,Within Range,
+22,6,14,6,Flash Point,ASTM D93,45.6,degC,38,,>= 38,2026-01-25,Ayesha Khan,Within Range,
+23,6,14,6,Total Sulfur,ASTM D4294,0.109,wt%,,0.3,<= 0.3,2026-01-22,Rabia Anwar,Within Range,
+24,6,14,6,Smoke Point,ASTM D1322,22.0,mm,19,,>= 19,2026-01-21,Usman Tariq,Within Range,
+25,7,41,9,Density @ 15C,ASTM D4052,982.0,kg/m3,,991,<= 991,2026-02-06,Usman Tariq,Within Range,
+26,7,41,9,Kinematic Viscosity @ 50C,ASTM D445,126.8,mm2/s,,180,<= 180,2026-02-03,Sana Malik,Within Range,
+27,7,41,9,Flash Point,ASTM D93,85.5,degC,66,,>= 66,2026-02-05,Hamza Raza,Within Range,
+28,7,41,9,Total Sulfur,ASTM D4294,3.71,wt%,,3.5,<= 3.5,2026-02-07,Imran Qureshi,Out of Range,Client notified of deviation
+29,7,41,9,Water by Distillation,ASTM D95,0.62,vol%,,1.0,<= 1,2026-02-06,Nadia Hussain,Within Range,
+30,8,47,8,Density @ 15C,ASTM D4052,787.5,kg/m3,775,840,775 - 840,2026-02-04,Imran Qureshi,Within Range,
+31,8,47,8,Flash Point,ASTM D93,39.9,degC,38,,>= 38,2026-02-06,Sana Malik,Within Range,Checked by supervisor
+32,8,47,8,Total Sulfur,ASTM D4294,0.055,wt%,,0.3,<= 0.3,2026-02-05,Sana Malik,Within Range,
+33,8,47,8,Smoke Point,ASTM D1322,21.4,mm,19,,>= 19,2026-02-06,Nadia Hussain,Within Range,Checked by supervisor
+34,9,9,10,Density @ 15C,ASTM D4052,754.3,kg/m3,715,780,715 - 780,2026-02-08,Rabia Anwar,Within Range,
+35,9,9,10,Distillation T90,ASTM D86,178.5,degC,,190,<= 190,2026-02-06,Sana Malik,Within Range,
+36,9,9,10,Total Sulfur,ASTM D4294,0.025,wt%,,0.05,<= 0.05,2026-02-08,Imran Qureshi,Within Range,
+37,10,51,11,Density @ 15C,ASTM D4052,867.5,kg/m3,820,860,820 - 860,2026-02-28,Sana Malik,Out of Range,Verified on repeat run
+38,10,51,11,Kinematic Viscosity @ 40C,ASTM D445,3.27,mm2/s,2.0,4.5,2 - 4.5,2026-02-27,Ayesha Khan,Within Range,
+39,10,51,11,Flash Point,ASTM D93,65.5,degC,54,,>= 54,2026-02-25,Bilal Ahmed,Within Range,
+40,10,51,11,Total Sulfur,ASTM D4294,0.037,wt%,,0.05,<= 0.05,2026-02-28,Nadia Hussain,Within Range,
+41,11,27,12,Density @ 15C,ASTM D4052,828.6,kg/m3,820,860,820 - 860,2026-02-26,Bilal Ahmed,Within Range,
+42,11,27,12,Kinematic Viscosity @ 40C,ASTM D445,3.15,mm2/s,2.0,4.5,2 - 4.5,2026-02-28,Ayesha Khan,Within Range,
+43,11,27,12,Flash Point,ASTM D93,71.8,degC,54,,>= 54,2026-02-28,Nadia Hussain,Within Range,
+44,11,27,12,Total Sulfur,ASTM D4294,0.035,wt%,,0.05,<= 0.05,2026-03-01,Usman Tariq,Within Range,
+45,11,27,12,Cetane Index,ASTM D4737,55.1,index,45,,>= 45,2026-02-27,,Within Range,
+46,11,27,12,Water Content,ASTM D6304,107,mg/kg,,200,<= 200,2026-02-26,Ayesha Khan,Within Range,Checked by supervisor
+47,12,27,12,Density @ 15C,ASTM D4052,837.9,kg/m3,820,860,820 - 860,2026-02-27,Hamza Raza,Within Range,
+48,12,27,12,Kinematic Viscosity @ 40C,ASTM D445,3.47,mm2/s,2.0,4.5,2 - 4.5,2026-02-28,Bilal Ahmed,Within Range,
+49,12,27,12,Flash Point,ASTM D93,75.4,degC,54,,>= 54,2026-02-28,Usman Tariq,Within Range,
+50,12,27,12,Total Sulfur,ASTM D4294,0.043,wt%,,0.05,<= 0.05,2026-03-01,Ayesha Khan,Within Range,
+51,12,27,12,Cetane Index,ASTM D4737,51.5,index,45,,>= 45,2026-02-26,,Within Range,
+52,12,27,12,Water Content,ASTM D6304,168,mg/kg,,200,<= 200,2026-03-01,Sana Malik,Within Range,
+53,13,12,13,Density @ 15C,ASTM D4052,971.1,kg/m3,,991,<= 991,2026-03-02,Ayesha Khan,Within Range,
+54,13,12,13,Kinematic Viscosity @ 50C,ASTM D445,137.4,mm2/s,,180,<= 180,2026-03-01,Nadia Hussain,Within Range,
+55,13,12,13,Flash Point,ASTM D93,67.3,degC,66,,>= 66,2026-03-02,Rabia Anwar,Within Range,Repeat run confirmed
+56,13,12,13,Total Sulfur,ASTM D4294,3.48,wt%,,3.5,<= 3.5,2026-02-28,Imran Qureshi,Within Range,
+57,13,12,13,Pour Point,ASTM D97,10,degC,,24,<= 24,2026-02-28,Bilal Ahmed,Within Range,
+58,13,12,13,Water by Distillation,ASTM D95,1.11,vol%,,1.0,<= 1,2026-03-01,Usman Tariq,Out of Range,Verified on repeat run
+59,14,35,14,Density @ 15C,ASTM D4052,971.0,kg/m3,,991,<= 991,2026-03-04,Bilal Ahmed,Within Range,
+60,14,35,14,Kinematic Viscosity @ 50C,ASTM D445,167.2,mm2/s,,180,<= 180,2026-02-28,Rabia Anwar,Within Range,
+61,14,35,14,Flash Point,ASTM D93,89.7,degC,66,,>= 66,2026-03-02,Ayesha Khan,Within Range,
+62,14,35,14,Total Sulfur,ASTM D4294,2.28,wt%,,3.5,<= 3.5,2026-02-28,,Within Range,
+63,14,35,14,Water by Distillation,ASTM D95,0.72,vol%,,1.0,<= 1,2026-03-03,,Within Range,
+64,15,27,15,Density @ 15C,ASTM D4052,831.2,kg/m3,820,860,820 - 860,2026-03-04,Sana Malik,Within Range,
+65,15,27,15,Kinematic Viscosity @ 40C,ASTM D445,3.69,mm2/s,2.0,4.5,2 - 4.5,2026-03-04,Hamza Raza,Within Range,Checked by supervisor
+66,15,27,15,Flash Point,ASTM D93,77.9,degC,54,,>= 54,2026-02-28,Hamza Raza,Within Range,Checked by supervisor
+67,15,27,15,Total Sulfur,ASTM D4294,0.037,wt%,,0.05,<= 0.05,2026-03-03,Usman Tariq,Within Range,
+68,15,27,15,Water Content,ASTM D6304,79,mg/kg,,200,<= 200,2026-02-28,Usman Tariq,Within Range,Checked by supervisor
+69,16,12,16,Density @ 15C,ASTM D4052,963.1,kg/m3,,991,<= 991,2026-02-28,Ayesha Khan,Within Range,
+70,16,12,16,Kinematic Viscosity @ 50C,ASTM D445,188.9,mm2/s,,180,<= 180,2026-03-02,Imran Qureshi,Out of Range,Verified on repeat run
+71,16,12,16,Flash Point,ASTM D93,98.6,degC,66,,>= 66,2026-03-02,Usman Tariq,Within Range,
+72,16,12,16,Total Sulfur,ASTM D4294,3.13,wt%,,3.5,<= 3.5,2026-03-02,Sana Malik,Within Range,
+73,17,12,16,Density @ 15C,ASTM D4052,979.0,kg/m3,,991,<= 991,2026-03-02,,Within Range,
+74,17,12,16,Kinematic Viscosity @ 50C,ASTM D445,153.1,mm2/s,,180,<= 180,2026-03-05,,Within Range,
+75,17,12,16,Flash Point,ASTM D93,90.9,degC,66,,>= 66,2026-03-05,Imran Qureshi,Within Range,Checked by supervisor
+76,17,12,16,Total Sulfur,ASTM D4294,3.19,wt%,,3.5,<= 3.5,2026-03-02,Usman Tariq,Within Range,
+77,18,4,17,Density @ 15C,ASTM D4052,986.9,kg/m3,,991,<= 991,2026-03-24,Bilal Ahmed,Within Range,
+78,18,4,17,Kinematic Viscosity @ 50C,ASTM D445,163.4,mm2/s,,180,<= 180,2026-03-24,Nadia Hussain,Within Range,
+79,18,4,17,Flash Point,ASTM D93,86.6,degC,66,,>= 66,2026-03-23,Hamza Raza,Within Range,
+80,18,4,17,Total Sulfur,ASTM D4294,2.46,wt%,,3.5,<= 3.5,2026-03-23,Hamza Raza,Within Range,
+81,18,4,17,Pour Point,ASTM D97,5,degC,,24,<= 24,2026-03-22,Rabia Anwar,Within Range,
+82,18,4,17,Water by Distillation,ASTM D95,0.6,vol%,,1.0,<= 1,2026-03-21,Nadia Hussain,Within Range,
+83,19,22,18,Density @ 15C,ASTM D4052,841.9,kg/m3,820,860,820 - 860,2026-03-25,Nadia Hussain,Within Range,
+84,19,22,18,Kinematic Viscosity @ 40C,ASTM D445,2.28,mm2/s,2.0,4.5,2 - 4.5,2026-03-24,,Within Range,
+85,19,22,18,Flash Point,ASTM D93,65.4,degC,54,,>= 54,2026-03-24,Hamza Raza,Within Range,Checked by supervisor
+86,19,22,18,Total Sulfur,ASTM D4294,0.042,wt%,,0.05,<= 0.05,2026-03-25,Bilal Ahmed,Within Range,
+87,20,8,19,Density @ 15C,ASTM D4052,970.3,kg/m3,,991,<= 991,2026-03-28,Rabia Anwar,Within Range,
+88,20,8,19,Kinematic Viscosity @ 50C,ASTM D445,157.6,mm2/s,,180,<= 180,2026-03-29,Bilal Ahmed,Within Range,
+89,20,8,19,Flash Point,ASTM D93,82.8,degC,66,,>= 66,2026-03-30,Ayesha Khan,Within Range,Repeat run confirmed
+90,20,8,19,Total Sulfur,ASTM D4294,2.69,wt%,,3.5,<= 3.5,2026-03-30,Imran Qureshi,Within Range,
+91,20,8,19,Pour Point,ASTM D97,6,degC,,24,<= 24,2026-03-30,Bilal Ahmed,Within Range,
+92,20,8,19,Water by Distillation,ASTM D95,0.41,vol%,,1.0,<= 1,2026-03-29,Nadia Hussain,Within Range,
+93,21,35,20,Density @ 15C,ASTM D4052,972.5,kg/m3,,991,<= 991,2026-03-30,Rabia Anwar,Within Range,
+94,21,35,20,Kinematic Viscosity @ 50C,ASTM D445,176.7,mm2/s,,180,<= 180,2026-04-02,Imran Qureshi,Within Range,
+95,21,35,20,Flash Point,ASTM D93,77.8,degC,66,,>= 66,2026-04-02,Usman Tariq,Within Range,
+96,21,35,20,Total Sulfur,ASTM D4294,2.23,wt%,,3.5,<= 3.5,2026-04-03,Usman Tariq,Within Range,
+97,21,35,20,Pour Point,ASTM D97,12,degC,,24,<= 24,2026-03-30,Imran Qureshi,Within Range,
+98,22,44,22,Density @ 15C,ASTM D4052,806.0,kg/m3,775,840,775 - 840,2026-04-07,,Within Range,
+99,22,44,22,Flash Point,ASTM D93,48.0,degC,38,,>= 38,2026-04-08,Ayesha Khan,Within Range,
+100,22,44,22,Total Sulfur,ASTM D4294,0.061,wt%,,0.3,<= 0.3,2026-04-07,Usman Tariq,Within Range,
+101,22,44,22,Smoke Point,ASTM D1322,25.4,mm,19,,>= 19,2026-04-10,Sana Malik,Within Range,
+102,23,29,21,Density @ 15C,ASTM D4052,979.6,kg/m3,,991,<= 991,2026-04-10,Sana Malik,Within Range,Checked by supervisor
+103,23,29,21,Kinematic Viscosity @ 50C,ASTM D445,187.5,mm2/s,,180,<= 180,2026-04-07,Ayesha Khan,Out of Range,Client notified of deviation
+104,23,29,21,Flash Point,ASTM D93,100.8,degC,66,,>= 66,2026-04-08,Bilal Ahmed,Within Range,
+105,23,29,21,Total Sulfur,ASTM D4294,2.72,wt%,,3.5,<= 3.5,2026-04-10,,Within Range,
+106,23,29,21,Pour Point,ASTM D97,26,degC,,24,<= 24,2026-04-11,Hamza Raza,Out of Range,Verified on repeat run
+107,23,29,21,Water by Distillation,ASTM D95,0.65,vol%,,1.0,<= 1,2026-04-08,Rabia Anwar,Within Range,
+108,24,44,22,Density @ 15C,ASTM D4052,816.5,kg/m3,775,840,775 - 840,2026-04-09,Nadia Hussain,Within Range,
+109,24,44,22,Flash Point,ASTM D93,44.5,degC,38,,>= 38,2026-04-10,Rabia Anwar,Within Range,
+110,24,44,22,Total Sulfur,ASTM D4294,0.088,wt%,,0.3,<= 0.3,2026-04-08,Bilal Ahmed,Within Range,
+111,24,44,22,Smoke Point,ASTM D1322,20.4,mm,19,,>= 19,2026-04-08,Imran Qureshi,Within Range,
+112,25,44,23,Density @ 15C,ASTM D4052,811.0,kg/m3,775,840,775 - 840,2026-04-18,Usman Tariq,Within Range,Repeat run confirmed
+113,25,44,23,Flash Point,ASTM D93,47.7,degC,38,,>= 38,2026-04-20,Sana Malik,Within Range,
+114,25,44,23,Total Sulfur,ASTM D4294,0.102,wt%,,0.3,<= 0.3,2026-04-18,,Within Range,
+115,26,5,25,Density @ 15C,ASTM D4052,804.7,kg/m3,775,840,775 - 840,2026-04-23,Rabia Anwar,Within Range,Checked by supervisor
+116,26,5,25,Flash Point,ASTM D93,44.8,degC,38,,>= 38,2026-04-21,Nadia Hussain,Within Range,
+117,26,5,25,Total Sulfur,ASTM D4294,0.064,wt%,,0.3,<= 0.3,2026-04-21,Bilal Ahmed,Within Range,
+118,27,38,26,Density @ 15C,ASTM D4052,814.5,kg/m3,775,840,775 - 840,2026-04-23,Bilal Ahmed,Within Range,
+119,27,38,26,Flash Point,ASTM D93,46.4,degC,38,,>= 38,2026-04-24,Bilal Ahmed,Within Range,
+120,27,38,26,Total Sulfur,ASTM D4294,0.037,wt%,,0.3,<= 0.3,2026-04-23,Bilal Ahmed,Within Range,
+121,28,55,27,Density @ 15C,ASTM D4052,746.5,kg/m3,715,780,715 - 780,2026-04-21,Sana Malik,Within Range,
+122,28,55,27,Distillation T90,ASTM D86,177.3,degC,,190,<= 190,2026-04-24,Imran Qureshi,Within Range,
+123,28,55,27,Total Sulfur,ASTM D4294,0.046,wt%,,0.05,<= 0.05,2026-04-22,Nadia Hussain,Within Range,
+124,29,55,27,Density @ 15C,ASTM D4052,739.9,kg/m3,715,780,715 - 780,2026-04-22,Rabia Anwar,Within Range,
+125,29,55,27,Distillation T90,ASTM D86,173.2,degC,,190,<= 190,2026-04-23,Rabia Anwar,Within Range,
+126,29,55,27,Total Sulfur,ASTM D4294,0.047,wt%,,0.05,<= 0.05,2026-04-21,Usman Tariq,Within Range,
+127,30,16,28,Density @ 15C,ASTM D4052,817.7,kg/m3,820,860,820 - 860,2026-04-22,Imran Qureshi,Out of Range,Retest recommended
+128,30,16,28,Kinematic Viscosity @ 40C,ASTM D445,1.71,mm2/s,2.0,4.5,2 - 4.5,2026-04-22,Imran Qureshi,Out of Range,Retest recommended
+129,30,16,28,Flash Point,ASTM D93,67.4,degC,54,,>= 54,2026-04-24,Nadia Hussain,Within Range,
+130,30,16,28,Total Sulfur,ASTM D4294,0.019,wt%,,0.05,<= 0.05,2026-04-24,Hamza Raza,Within Range,
+131,30,16,28,Water Content,ASTM D6304,250,mg/kg,,200,<= 200,2026-04-26,Rabia Anwar,Out of Range,Verified on repeat run
+132,31,38,26,Density @ 15C,ASTM D4052,797.3,kg/m3,775,840,775 - 840,2026-04-25,Imran Qureshi,Within Range,
+133,31,38,26,Flash Point,ASTM D93,45.3,degC,38,,>= 38,2026-04-25,Bilal Ahmed,Within Range,Checked by supervisor
+134,31,38,26,Total Sulfur,ASTM D4294,0.176,wt%,,0.3,<= 0.3,2026-04-26,Imran Qureshi,Within Range,
+135,32,18,29,Density @ 15C,ASTM D4052,978.9,kg/m3,,991,<= 991,2026-05-02,Usman Tariq,Within Range,
+136,32,18,29,Kinematic Viscosity @ 50C,ASTM D445,186.9,mm2/s,,180,<= 180,2026-04-28,Imran Qureshi,Out of Range,Retest recommended
+137,32,18,29,Flash Point,ASTM D93,71.4,degC,66,,>= 66,2026-05-01,Hamza Raza,Within Range,
+138,32,18,29,Total Sulfur,ASTM D4294,3.33,wt%,,3.5,<= 3.5,2026-05-02,Sana Malik,Within Range,
+139,32,18,29,Pour Point,ASTM D97,13,degC,,24,<= 24,2026-04-29,Rabia Anwar,Within Range,
+140,32,18,29,Water by Distillation,ASTM D95,0.87,vol%,,1.0,<= 1,2026-05-02,Bilal Ahmed,Within Range,
+141,33,28,30,Density @ 15C,ASTM D4052,833.5,kg/m3,820,860,820 - 860,2026-05-03,Bilal Ahmed,Within Range,
+142,33,28,30,Kinematic Viscosity @ 40C,ASTM D445,4.76,mm2/s,2.0,4.5,2 - 4.5,2026-05-02,Rabia Anwar,Out of Range,Verified on repeat run
+143,33,28,30,Flash Point,ASTM D93,72.5,degC,54,,>= 54,2026-05-02,Rabia Anwar,Within Range,
+144,33,28,30,Total Sulfur,ASTM D4294,0.049,wt%,,0.05,<= 0.05,2026-04-29,Usman Tariq,Within Range,
+145,33,28,30,Water Content,ASTM D6304,81,mg/kg,,200,<= 200,2026-04-29,Usman Tariq,Within Range,
+146,34,28,30,Density @ 15C,ASTM D4052,842.9,kg/m3,820,860,820 - 860,2026-04-30,Bilal Ahmed,Within Range,
+147,34,28,30,Kinematic Viscosity @ 40C,ASTM D445,4.08,mm2/s,2.0,4.5,2 - 4.5,2026-05-01,Imran Qureshi,Within Range,
+148,34,28,30,Flash Point,ASTM D93,68.3,degC,54,,>= 54,2026-05-04,Imran Qureshi,Within Range,
+149,34,28,30,Total Sulfur,ASTM D4294,0.029,wt%,,0.05,<= 0.05,2026-05-04,Ayesha Khan,Within Range,Checked by supervisor
+150,34,28,30,Water Content,ASTM D6304,98,mg/kg,,200,<= 200,2026-05-03,Ayesha Khan,Within Range,
+151,35,23,32,Density @ 15C,ASTM D4052,833.2,kg/m3,820,860,820 - 860,2026-05-06,,Within Range,
+152,35,23,32,Kinematic Viscosity @ 40C,ASTM D445,3.24,mm2/s,2.0,4.5,2 - 4.5,2026-05-08,Imran Qureshi,Within Range,
+153,35,23,32,Flash Point,ASTM D93,72.8,degC,54,,>= 54,2026-05-05,Hamza Raza,Within Range,
+154,35,23,32,Total Sulfur,ASTM D4294,0.046,wt%,,0.05,<= 0.05,2026-05-07,Imran Qureshi,Within Range,
+155,36,49,31,Density @ 15C,ASTM D4052,833.9,kg/m3,820,860,820 - 860,2026-05-08,Imran Qureshi,Within Range,
+156,36,49,31,Kinematic Viscosity @ 40C,ASTM D445,3.23,mm2/s,2.0,4.5,2 - 4.5,2026-05-08,Hamza Raza,Within Range,
+157,36,49,31,Flash Point,ASTM D93,71.2,degC,54,,>= 54,2026-05-09,Rabia Anwar,Within Range,
+158,36,49,31,Total Sulfur,ASTM D4294,0.04,wt%,,0.05,<= 0.05,2026-05-09,Nadia Hussain,Within Range,Checked by supervisor
+159,36,49,31,Cetane Index,ASTM D4737,53.6,index,45,,>= 45,2026-05-07,Hamza Raza,Within Range,
+160,37,4,33,Density @ 15C,ASTM D4052,967.8,kg/m3,,991,<= 991,2026-05-16,Hamza Raza,Within Range,
+161,37,4,33,Kinematic Viscosity @ 50C,ASTM D445,144.9,mm2/s,,180,<= 180,2026-05-18,Ayesha Khan,Within Range,Checked by supervisor
+162,37,4,33,Flash Point,ASTM D93,81.0,degC,66,,>= 66,2026-05-18,Rabia Anwar,Within Range,
+163,37,4,33,Total Sulfur,ASTM D4294,2.51,wt%,,3.5,<= 3.5,2026-05-15,Bilal Ahmed,Within Range,
+164,37,4,33,Pour Point,ASTM D97,14,degC,,24,<= 24,2026-05-18,Imran Qureshi,Within Range,Checked by supervisor
+165,37,4,33,Water by Distillation,ASTM D95,0.56,vol%,,1.0,<= 1,2026-05-16,Bilal Ahmed,Within Range,
+166,38,37,35,Density @ 15C,ASTM D4052,838.8,kg/m3,820,860,820 - 860,2026-05-17,Sana Malik,Within Range,
+167,38,37,35,Kinematic Viscosity @ 40C,ASTM D445,3.5,mm2/s,2.0,4.5,2 - 4.5,2026-05-19,Usman Tariq,Within Range,
+168,38,37,35,Flash Point,ASTM D93,70.9,degC,54,,>= 54,2026-05-17,Hamza Raza,Within Range,
+169,38,37,35,Total Sulfur,ASTM D4294,0.039,wt%,,0.05,<= 0.05,2026-05-20,Usman Tariq,Within Range,
+170,38,37,35,Water Content,ASTM D6304,65,mg/kg,,200,<= 200,2026-05-20,Hamza Raza,Within Range,
+171,39,37,35,Density @ 15C,ASTM D4052,827.5,kg/m3,820,860,820 - 860,2026-05-19,Ayesha Khan,Within Range,
+172,39,37,35,Kinematic Viscosity @ 40C,ASTM D445,3.59,mm2/s,2.0,4.5,2 - 4.5,2026-05-19,Sana Malik,Within Range,
+173,39,37,35,Flash Point,ASTM D93,62.6,degC,54,,>= 54,2026-05-18,Hamza Raza,Within Range,
+174,39,37,35,Total Sulfur,ASTM D4294,0.042,wt%,,0.05,<= 0.05,2026-05-19,Rabia Anwar,Within Range,
+175,39,37,35,Water Content,ASTM D6304,196,mg/kg,,200,<= 200,2026-05-19,Bilal Ahmed,Within Range,
+176,40,20,36,Density @ 15C,ASTM D4052,751.1,kg/m3,715,780,715 - 780,2026-05-23,Hamza Raza,Within Range,
+177,40,20,36,Distillation T90,ASTM D86,183.2,degC,,190,<= 190,2026-05-20,Nadia Hussain,Within Range,
+178,40,20,36,Total Sulfur,ASTM D4294,0.034,wt%,,0.05,<= 0.05,2026-05-22,Imran Qureshi,Within Range,Repeat run confirmed
+179,41,58,37,Density @ 15C,ASTM D4052,968.4,kg/m3,,991,<= 991,2026-05-24,Usman Tariq,Within Range,Repeat run confirmed
+180,41,58,37,Kinematic Viscosity @ 50C,ASTM D445,121.6,mm2/s,,180,<= 180,2026-05-22,Rabia Anwar,Within Range,
+181,41,58,37,Flash Point,ASTM D93,66.6,degC,66,,>= 66,2026-05-23,Nadia Hussain,Within Range,Repeat run confirmed
+182,41,58,37,Total Sulfur,ASTM D4294,2.43,wt%,,3.5,<= 3.5,2026-05-21,Imran Qureshi,Within Range,
+183,42,25,38,Density @ 15C,ASTM D4052,964.3,kg/m3,,991,<= 991,2026-05-27,Bilal Ahmed,Within Range,Repeat run confirmed
+184,42,25,38,Kinematic Viscosity @ 50C,ASTM D445,151.9,mm2/s,,180,<= 180,2026-05-27,Imran Qureshi,Within Range,
+185,42,25,38,Flash Point,ASTM D93,112.5,degC,66,,>= 66,2026-05-28,Sana Malik,Within Range,
+186,42,25,38,Total Sulfur,ASTM D4294,2.36,wt%,,3.5,<= 3.5,2026-05-25,Rabia Anwar,Within Range,
+187,42,25,38,Pour Point,ASTM D97,15,degC,,24,<= 24,2026-05-25,Bilal Ahmed,Within Range,
+188,42,25,38,Water by Distillation,ASTM D95,0.28,vol%,,1.0,<= 1,2026-05-26,Ayesha Khan,Within Range,
+189,43,33,39,Density @ 15C,ASTM D4052,786.8,kg/m3,775,840,775 - 840,2026-05-29,Nadia Hussain,Within Range,
+190,43,33,39,Flash Point,ASTM D93,45.5,degC,38,,>= 38,2026-05-29,Imran Qureshi,Within Range,
+191,43,33,39,Total Sulfur,ASTM D4294,0.064,wt%,,0.3,<= 0.3,2026-05-29,Nadia Hussain,Within Range,
+192,43,33,39,Smoke Point,ASTM D1322,19.8,mm,19,,>= 19,2026-05-25,Ayesha Khan,Within Range,
+193,44,34,40,Density @ 15C,ASTM D4052,1007.4,kg/m3,,991,<= 991,2026-05-29,Nadia Hussain,Out of Range,Retest recommended
+194,44,34,40,Kinematic Viscosity @ 50C,ASTM D445,186.6,mm2/s,,180,<= 180,2026-05-29,Ayesha Khan,Out of Range,Verified on repeat run
+195,44,34,40,Flash Point,ASTM D93,89.4,degC,66,,>= 66,2026-05-28,Nadia Hussain,Within Range,
+196,44,34,40,Total Sulfur,ASTM D4294,2.68,wt%,,3.5,<= 3.5,2026-05-27,,Within Range,
+197,45,45,41,Density @ 15C,ASTM D4052,844.1,kg/m3,775,840,775 - 840,2026-06-03,Bilal Ahmed,Out of Range,Client notified of deviation
+198,45,45,41,Flash Point,ASTM D93,49.9,degC,38,,>= 38,2026-06-05,Imran Qureshi,Within Range,
+199,45,45,41,Total Sulfur,ASTM D4294,0.128,wt%,,0.3,<= 0.3,2026-06-07,Nadia Hussain,Within Range,
+200,45,45,41,Smoke Point,ASTM D1322,25.1,mm,19,,>= 19,2026-06-06,Hamza Raza,Within Range,
+201,46,41,42,Density @ 15C,ASTM D4052,972.7,kg/m3,,991,<= 991,2026-06-06,Imran Qureshi,Within Range,
+202,46,41,42,Kinematic Viscosity @ 50C,ASTM D445,149.2,mm2/s,,180,<= 180,2026-06-04,Ayesha Khan,Within Range,
+203,46,41,42,Flash Point,ASTM D93,92.5,degC,66,,>= 66,2026-06-07,Nadia Hussain,Within Range,
+204,46,41,42,Total Sulfur,ASTM D4294,3.7,wt%,,3.5,<= 3.5,2026-06-08,Bilal Ahmed,Out of Range,Verified on repeat run
+205,47,45,41,Density @ 15C,ASTM D4052,805.4,kg/m3,775,840,775 - 840,2026-06-07,Usman Tariq,Within Range,
+206,47,45,41,Flash Point,ASTM D93,48.4,degC,38,,>= 38,2026-06-08,Sana Malik,Within Range,
+207,47,45,41,Total Sulfur,ASTM D4294,0.147,wt%,,0.3,<= 0.3,2026-06-05,Rabia Anwar,Within Range,
+208,47,45,41,Smoke Point,ASTM D1322,23.3,mm,19,,>= 19,2026-06-06,Nadia Hussain,Within Range,
+209,48,52,43,Density @ 15C,ASTM D4052,836.9,kg/m3,820,860,820 - 860,2026-06-11,Bilal Ahmed,Within Range,Checked by supervisor
+210,48,52,43,Kinematic Viscosity @ 40C,ASTM D445,3.36,mm2/s,2.0,4.5,2 - 4.5,2026-06-07,Nadia Hussain,Within Range,
+211,48,52,43,Flash Point,ASTM D93,49.6,degC,54,,>= 54,2026-06-10,Bilal Ahmed,Out of Range,Retest recommended
+212,48,52,43,Total Sulfur,ASTM D4294,0.038,wt%,,0.05,<= 0.05,2026-06-09,Sana Malik,Within Range,
+213,49,2,44,Density @ 15C,ASTM D4052,842.7,kg/m3,820,860,820 - 860,2026-06-11,Hamza Raza,Within Range,
+214,49,2,44,Kinematic Viscosity @ 40C,ASTM D445,2.71,mm2/s,2.0,4.5,2 - 4.5,2026-06-09,Imran Qureshi,Within Range,
+215,49,2,44,Flash Point,ASTM D93,76.1,degC,54,,>= 54,2026-06-10,Ayesha Khan,Within Range,
+216,49,2,44,Total Sulfur,ASTM D4294,0.015,wt%,,0.05,<= 0.05,2026-06-08,Imran Qureshi,Within Range,Repeat run confirmed
+217,49,2,44,Cetane Index,ASTM D4737,48.8,index,45,,>= 45,2026-06-07,Bilal Ahmed,Within Range,
+218,50,11,45,Density @ 15C,ASTM D4052,835.7,kg/m3,820,860,820 - 860,2026-06-11,Imran Qureshi,Within Range,
+219,50,11,45,Kinematic Viscosity @ 40C,ASTM D445,2.86,mm2/s,2.0,4.5,2 - 4.5,2026-06-11,Bilal Ahmed,Within Range,
+220,50,11,45,Flash Point,ASTM D93,59.5,degC,54,,>= 54,2026-06-14,Usman Tariq,Within Range,
+221,50,11,45,Total Sulfur,ASTM D4294,0.044,wt%,,0.05,<= 0.05,2026-06-14,Usman Tariq,Within Range,
+222,50,11,45,Cetane Index,ASTM D4737,46.5,index,45,,>= 45,2026-06-12,Imran Qureshi,Within Range,
+223,51,11,46,Density @ 15C,ASTM D4052,845.8,kg/m3,820,860,820 - 860,2026-06-13,Rabia Anwar,Within Range,
+224,51,11,46,Kinematic Viscosity @ 40C,ASTM D445,3.21,mm2/s,2.0,4.5,2 - 4.5,2026-06-15,Hamza Raza,Within Range,
+225,51,11,46,Flash Point,ASTM D93,64.1,degC,54,,>= 54,2026-06-14,Usman Tariq,Within Range,
+226,51,11,46,Total Sulfur,ASTM D4294,0.039,wt%,,0.05,<= 0.05,2026-06-15,,Within Range,
+227,51,11,46,Water Content,ASTM D6304,76,mg/kg,,200,<= 200,2026-06-14,Rabia Anwar,Within Range,
+228,52,21,47,Density @ 15C,ASTM D4052,961.0,kg/m3,,991,<= 991,2026-06-23,Sana Malik,Within Range,
+229,52,21,47,Kinematic Viscosity @ 50C,ASTM D445,143.9,mm2/s,,180,<= 180,2026-06-24,Sana Malik,Within Range,
+230,52,21,47,Flash Point,ASTM D93,69.9,degC,66,,>= 66,2026-06-24,Imran Qureshi,Within Range,
+231,52,21,47,Total Sulfur,ASTM D4294,3.0,wt%,,3.5,<= 3.5,2026-06-22,Rabia Anwar,Within Range,
+232,52,21,47,Water by Distillation,ASTM D95,0.4,vol%,,1.0,<= 1,2026-06-23,,Within Range,
+233,53,36,48,Density @ 15C,ASTM D4052,965.1,kg/m3,,991,<= 991,2026-06-24,Sana Malik,Within Range,
+234,53,36,48,Kinematic Viscosity @ 50C,ASTM D445,156.0,mm2/s,,180,<= 180,2026-06-25,Ayesha Khan,Within Range,
+235,53,36,48,Flash Point,ASTM D93,82.6,degC,66,,>= 66,2026-06-26,Rabia Anwar,Within Range,
+236,53,36,48,Total Sulfur,ASTM D4294,2.31,wt%,,3.5,<= 3.5,2026-06-25,Sana Malik,Within Range,
+237,53,36,48,Water by Distillation,ASTM D95,0.72,vol%,,1.0,<= 1,2026-06-27,Usman Tariq,Within Range,
+238,54,42,49,Density @ 15C,ASTM D4052,963.7,kg/m3,,991,<= 991,2026-07-04,Sana Malik,Within Range,Repeat run confirmed
+239,54,42,49,Kinematic Viscosity @ 50C,ASTM D445,155.0,mm2/s,,180,<= 180,2026-07-04,Hamza Raza,Within Range,
+240,54,42,49,Flash Point,ASTM D93,85.1,degC,66,,>= 66,2026-07-07,Sana Malik,Within Range,
+241,54,42,49,Total Sulfur,ASTM D4294,2.68,wt%,,3.5,<= 3.5,2026-07-06,Nadia Hussain,Within Range,
+242,54,42,49,Water by Distillation,ASTM D95,0.5,vol%,,1.0,<= 1,2026-07-04,Sana Malik,Within Range,
+243,55,40,50,Density @ 15C,ASTM D4052,826.3,kg/m3,820,860,820 - 860,2026-07-06,Bilal Ahmed,Within Range,
+244,55,40,50,Kinematic Viscosity @ 40C,ASTM D445,2.81,mm2/s,2.0,4.5,2 - 4.5,2026-07-06,Hamza Raza,Within Range,
+245,55,40,50,Flash Point,ASTM D93,68.1,degC,54,,>= 54,2026-07-08,Hamza Raza,Within Range,Checked by supervisor
+246,55,40,50,Total Sulfur,ASTM D4294,0.035,wt%,,0.05,<= 0.05,2026-07-06,Sana Malik,Within Range,
+247,55,40,50,Cetane Index,ASTM D4737,53.2,index,45,,>= 45,2026-07-07,Ayesha Khan,Within Range,
+248,55,40,50,Water Content,ASTM D6304,181,mg/kg,,200,<= 200,2026-07-07,Rabia Anwar,Within Range,
+249,56,36,52,Density @ 15C,ASTM D4052,980.4,kg/m3,,991,<= 991,2026-07-09,Rabia Anwar,Within Range,
+250,56,36,52,Kinematic Viscosity @ 50C,ASTM D445,145.2,mm2/s,,180,<= 180,2026-07-08,Ayesha Khan,Within Range,
+251,56,36,52,Flash Point,ASTM D93,70.8,degC,66,,>= 66,2026-07-11,Usman Tariq,Within Range,
+252,56,36,52,Total Sulfur,ASTM D4294,2.1,wt%,,3.5,<= 3.5,2026-07-12,Usman Tariq,Within Range,
+253,56,36,52,Pour Point,ASTM D97,14,degC,,24,<= 24,2026-07-08,Imran Qureshi,Within Range,
+254,56,36,52,Water by Distillation,ASTM D95,0.51,vol%,,1.0,<= 1,2026-07-10,Bilal Ahmed,Within Range,
+255,57,60,51,Density @ 15C,ASTM D4052,737.5,kg/m3,715,780,715 - 780,2026-07-09,Sana Malik,Within Range,Repeat run confirmed
+256,57,60,51,Distillation T90,ASTM D86,170.6,degC,,190,<= 190,2026-07-11,Ayesha Khan,Within Range,
+257,57,60,51,Total Sulfur,ASTM D4294,0.033,wt%,,0.05,<= 0.05,2026-07-10,Imran Qureshi,Within Range,
+258,58,46,53,Density @ 15C,ASTM D4052,822.8,kg/m3,820,860,820 - 860,2026-07-09,Usman Tariq,Within Range,
+259,58,46,53,Kinematic Viscosity @ 40C,ASTM D445,4.24,mm2/s,2.0,4.5,2 - 4.5,2026-07-11,Bilal Ahmed,Within Range,Checked by supervisor
+260,58,46,53,Flash Point,ASTM D93,64.2,degC,54,,>= 54,2026-07-09,,Within Range,Checked by supervisor
+261,58,46,53,Total Sulfur,ASTM D4294,0.064,wt%,,0.05,<= 0.05,2026-07-09,Imran Qureshi,Out of Range,Retest recommended
+262,58,46,53,Water Content,ASTM D6304,79,mg/kg,,200,<= 200,2026-07-11,Bilal Ahmed,Within Range,
+263,59,36,52,Density @ 15C,ASTM D4052,960.4,kg/m3,,991,<= 991,2026-07-14,Bilal Ahmed,Within Range,
+264,59,36,52,Kinematic Viscosity @ 50C,ASTM D445,120.5,mm2/s,,180,<= 180,2026-07-12,Bilal Ahmed,Within Range,
+265,59,36,52,Flash Point,ASTM D93,54.8,degC,66,,>= 66,2026-07-10,Nadia Hussain,Out of Range,Retest recommended
+266,59,36,52,Total Sulfur,ASTM D4294,3.24,wt%,,3.5,<= 3.5,2026-07-12,Nadia Hussain,Within Range,
+267,59,36,52,Pour Point,ASTM D97,16,degC,,24,<= 24,2026-07-14,Imran Qureshi,Within Range,
+268,59,36,52,Water by Distillation,ASTM D95,0.74,vol%,,1.0,<= 1,2026-07-12,Bilal Ahmed,Within Range,
+269,60,46,53,Density @ 15C,ASTM D4052,841.0,kg/m3,820,860,820 - 860,2026-07-15,Rabia Anwar,Within Range,
+270,60,46,53,Kinematic Viscosity @ 40C,ASTM D445,3.32,mm2/s,2.0,4.5,2 - 4.5,2026-07-13,Usman Tariq,Within Range,
+271,60,46,53,Flash Point,ASTM D93,80.5,degC,54,,>= 54,2026-07-14,Rabia Anwar,Within Range,Repeat run confirmed
+272,60,46,53,Total Sulfur,ASTM D4294,0.052,wt%,,0.05,<= 0.05,2026-07-13,Hamza Raza,Out of Range,Verified on repeat run
+273,60,46,53,Water Content,ASTM D6304,148,mg/kg,,200,<= 200,2026-07-13,,Within Range,Repeat run confirmed
+274,61,10,55,Density @ 15C,ASTM D4052,821.8,kg/m3,820,860,820 - 860,2026-07-16,,Within Range,
+275,61,10,55,Kinematic Viscosity @ 40C,ASTM D445,2.98,mm2/s,2.0,4.5,2 - 4.5,2026-07-16,Ayesha Khan,Within Range,
+276,61,10,55,Flash Point,ASTM D93,64.6,degC,54,,>= 54,2026-07-16,Ayesha Khan,Within Range,
+277,61,10,55,Total Sulfur,ASTM D4294,0.035,wt%,,0.05,<= 0.05,2026-07-18,Ayesha Khan,Within Range,
+278,62,30,54,Density @ 15C,ASTM D4052,746.9,kg/m3,715,780,715 - 780,2026-07-19,Rabia Anwar,Within Range,
+279,62,30,54,Distillation T90,ASTM D86,180.5,degC,,190,<= 190,2026-07-19,Usman Tariq,Within Range,
+280,62,30,54,Total Sulfur,ASTM D4294,0.024,wt%,,0.05,<= 0.05,2026-07-19,Imran Qureshi,Within Range,
+281,63,20,57,Density @ 15C,ASTM D4052,842.2,kg/m3,820,860,820 - 860,2026-07-21,Hamza Raza,Within Range,
+282,63,20,57,Kinematic Viscosity @ 40C,ASTM D445,3.43,mm2/s,2.0,4.5,2 - 4.5,2026-07-20,Rabia Anwar,Within Range,Checked by supervisor
+283,63,20,57,Flash Point,ASTM D93,69.0,degC,54,,>= 54,2026-07-18,Sana Malik,Within Range,
+284,63,20,57,Total Sulfur,ASTM D4294,0.055,wt%,,0.05,<= 0.05,2026-07-17,Sana Malik,Out of Range,Verified on repeat run
+285,63,20,57,Cetane Index,ASTM D4737,47.5,index,45,,>= 45,2026-07-20,Rabia Anwar,Within Range,Checked by supervisor
+286,64,32,56,Density @ 15C,ASTM D4052,836.6,kg/m3,820,860,820 - 860,2026-07-18,Nadia Hussain,Within Range,
+287,64,32,56,Kinematic Viscosity @ 40C,ASTM D445,2.37,mm2/s,2.0,4.5,2 - 4.5,2026-07-18,Hamza Raza,Within Range,
+288,64,32,56,Flash Point,ASTM D93,70.0,degC,54,,>= 54,2026-07-18,Nadia Hussain,Within Range,
+289,64,32,56,Total Sulfur,ASTM D4294,0.053,wt%,,0.05,<= 0.05,2026-07-22,Imran Qureshi,Out of Range,Verified on repeat run
+290,65,53,58,Density @ 15C,ASTM D4052,964.4,kg/m3,,991,<= 991,2026-07-25,Rabia Anwar,Within Range,
+291,65,53,58,Kinematic Viscosity @ 50C,ASTM D445,168.1,mm2/s,,180,<= 180,2026-07-24,Usman Tariq,Within Range,
+292,65,53,58,Flash Point,ASTM D93,79.7,degC,66,,>= 66,2026-07-26,Bilal Ahmed,Within Range,
+293,65,53,58,Total Sulfur,ASTM D4294,2.73,wt%,,3.5,<= 3.5,2026-07-24,Imran Qureshi,Within Range,
+294,65,53,58,Pour Point,ASTM D97,22,degC,,24,<= 24,2026-07-24,Nadia Hussain,Within Range,
+295,65,53,58,Water by Distillation,ASTM D95,0.43,vol%,,1.0,<= 1,2026-07-27,Bilal Ahmed,Within Range,
+296,66,45,60,Density @ 15C,ASTM D4052,827.2,kg/m3,820,860,820 - 860,2026-08-02,Rabia Anwar,Within Range,
+297,66,45,60,Kinematic Viscosity @ 40C,ASTM D445,3.82,mm2/s,2.0,4.5,2 - 4.5,2026-08-02,Ayesha Khan,Within Range,
+298,66,45,60,Flash Point,ASTM D93,73.7,degC,54,,>= 54,2026-08-03,Usman Tariq,Within Range,
+299,66,45,60,Total Sulfur,ASTM D4294,0.047,wt%,,0.05,<= 0.05,2026-08-04,Sana Malik,Within Range,Repeat run confirmed
+300,66,45,60,Cetane Index,ASTM D4737,48.5,index,45,,>= 45,2026-08-04,Usman Tariq,Within Range,
+301,67,5,61,Density @ 15C,ASTM D4052,786.7,kg/m3,775,840,775 - 840,2026-08-04,Nadia Hussain,Within Range,Repeat run confirmed
+302,67,5,61,Flash Point,ASTM D93,45.8,degC,38,,>= 38,2026-08-06,Rabia Anwar,Within Range,Repeat run confirmed
+303,67,5,61,Total Sulfur,ASTM D4294,0.104,wt%,,0.3,<= 0.3,2026-08-07,Bilal Ahmed,Within Range,
+304,67,5,61,Smoke Point,ASTM D1322,22.4,mm,19,,>= 19,2026-08-07,Imran Qureshi,Within Range,
+305,68,39,62,Density @ 15C,ASTM D4052,817.8,kg/m3,820,860,820 - 860,2026-08-17,Rabia Anwar,Out of Range,Verified on repeat run
+306,68,39,62,Kinematic Viscosity @ 40C,ASTM D445,1.81,mm2/s,2.0,4.5,2 - 4.5,2026-08-13,Imran Qureshi,Out of Range,Client notified of deviation
+307,68,39,62,Flash Point,ASTM D93,67.3,degC,54,,>= 54,2026-08-16,Hamza Raza,Within Range,
+308,68,39,62,Total Sulfur,ASTM D4294,0.06,wt%,,0.05,<= 0.05,2026-08-15,,Out of Range,Retest recommended
+309,68,39,62,Cetane Index,ASTM D4737,53.4,index,45,,>= 45,2026-08-14,Imran Qureshi,Within Range,
+310,69,19,63,Density @ 15C,ASTM D4052,797.3,kg/m3,775,840,775 - 840,2026-08-16,Bilal Ahmed,Within Range,
+311,69,19,63,Flash Point,ASTM D93,45.4,degC,38,,>= 38,2026-08-18,Nadia Hussain,Within Range,
+312,69,19,63,Total Sulfur,ASTM D4294,0.214,wt%,,0.3,<= 0.3,2026-08-16,Ayesha Khan,Within Range,
+313,70,8,64,Density @ 15C,ASTM D4052,834.0,kg/m3,820,860,820 - 860,2026-08-19,Ayesha Khan,Within Range,
+314,70,8,64,Kinematic Viscosity @ 40C,ASTM D445,3.25,mm2/s,2.0,4.5,2 - 4.5,2026-08-16,Sana Malik,Within Range,Checked by supervisor
+315,70,8,64,Flash Point,ASTM D93,69.1,degC,54,,>= 54,2026-08-18,Bilal Ahmed,Within Range,
+316,70,8,64,Total Sulfur,ASTM D4294,0.026,wt%,,0.05,<= 0.05,2026-08-18,Hamza Raza,Within Range,
+317,70,8,64,Water Content,ASTM D6304,109,mg/kg,,200,<= 200,2026-08-20,Sana Malik,Within Range,
+318,71,48,65,Density @ 15C,ASTM D4052,815.2,kg/m3,820,860,820 - 860,2026-08-22,Imran Qureshi,Out of Range,Retest recommended
+319,71,48,65,Kinematic Viscosity @ 40C,ASTM D445,1.68,mm2/s,2.0,4.5,2 - 4.5,2026-08-18,Ayesha Khan,Out of Range,Retest recommended
+320,71,48,65,Flash Point,ASTM D93,61.6,degC,54,,>= 54,2026-08-18,Hamza Raza,Within Range,
+321,71,48,65,Total Sulfur,ASTM D4294,0.023,wt%,,0.05,<= 0.05,2026-08-20,Nadia Hussain,Within Range,
+322,71,48,65,Cetane Index,ASTM D4737,50.5,index,45,,>= 45,2026-08-18,Ayesha Khan,Within Range,Checked by supervisor
+323,72,17,66,Density @ 15C,ASTM D4052,973.6,kg/m3,,991,<= 991,2026-08-27,Rabia Anwar,Within Range,
+324,72,17,66,Kinematic Viscosity @ 50C,ASTM D445,141.5,mm2/s,,180,<= 180,2026-08-27,Sana Malik,Within Range,
+325,72,17,66,Flash Point,ASTM D93,92.4,degC,66,,>= 66,2026-08-27,Bilal Ahmed,Within Range,
+326,72,17,66,Total Sulfur,ASTM D4294,3.0,wt%,,3.5,<= 3.5,2026-08-28,Imran Qureshi,Within Range,
+327,73,31,67,Density @ 15C,ASTM D4052,838.0,kg/m3,820,860,820 - 860,2026-08-29,Rabia Anwar,Within Range,
+328,73,31,67,Kinematic Viscosity @ 40C,ASTM D445,4.9,mm2/s,2.0,4.5,2 - 4.5,2026-08-28,Usman Tariq,Out of Range,Client notified of deviation
+329,73,31,67,Flash Point,ASTM D93,57.0,degC,54,,>= 54,2026-09-01,Rabia Anwar,Within Range,
+330,73,31,67,Total Sulfur,ASTM D4294,0.036,wt%,,0.05,<= 0.05,2026-08-31,,Within Range,
+331,73,31,67,Cetane Index,ASTM D4737,51.9,index,45,,>= 45,2026-08-29,Hamza Raza,Within Range,
+332,74,13,68,Density @ 15C,ASTM D4052,983.4,kg/m3,,991,<= 991,2026-09-01,Rabia Anwar,Within Range,Repeat run confirmed
+333,74,13,68,Kinematic Viscosity @ 50C,ASTM D445,155.4,mm2/s,,180,<= 180,2026-08-31,Ayesha Khan,Within Range,
+334,74,13,68,Flash Point,ASTM D93,62.2,degC,66,,>= 66,2026-08-31,,Out of Range,Client notified of deviation
+335,74,13,68,Total Sulfur,ASTM D4294,3.2,wt%,,3.5,<= 3.5,2026-08-30,Imran Qureshi,Within Range,
+336,74,13,68,Water by Distillation,ASTM D95,0.29,vol%,,1.0,<= 1,2026-08-30,Rabia Anwar,Within Range,
+337,75,59,69,Density @ 15C,ASTM D4052,802.0,kg/m3,775,840,775 - 840,2026-09-04,Imran Qureshi,Within Range,Repeat run confirmed
+338,75,59,69,Flash Point,ASTM D93,46.5,degC,38,,>= 38,2026-09-01,Hamza Raza,Within Range,
+339,75,59,69,Total Sulfur,ASTM D4294,0.112,wt%,,0.3,<= 0.3,2026-09-03,Hamza Raza,Within Range,
+340,75,59,69,Smoke Point,ASTM D1322,21.1,mm,19,,>= 19,2026-09-05,Hamza Raza,Within Range,
+341,76,59,70,Density @ 15C,ASTM D4052,749.6,kg/m3,715,780,715 - 780,2026-09-09,Sana Malik,Within Range,
+342,76,59,70,Distillation T90,ASTM D86,170.7,degC,,190,<= 190,2026-09-10,Hamza Raza,Within Range,
+343,76,59,70,Total Sulfur,ASTM D4294,0.057,wt%,,0.05,<= 0.05,2026-09-07,Imran Qureshi,Out of Range,Client notified of deviation
+344,77,60,71,Density @ 15C,ASTM D4052,843.3,kg/m3,820,860,820 - 860,2026-09-16,Hamza Raza,Within Range,
+345,77,60,71,Kinematic Viscosity @ 40C,ASTM D445,2.63,mm2/s,2.0,4.5,2 - 4.5,2026-09-17,Nadia Hussain,Within Range,
+346,77,60,71,Flash Point,ASTM D93,49.8,degC,54,,>= 54,2026-09-13,Nadia Hussain,Out of Range,Retest recommended
+347,77,60,71,Total Sulfur,ASTM D4294,0.049,wt%,,0.05,<= 0.05,2026-09-15,Ayesha Khan,Within Range,
+348,77,60,71,Cetane Index,ASTM D4737,50.7,index,45,,>= 45,2026-09-15,Hamza Raza,Within Range,
+349,77,60,71,Water Content,ASTM D6304,198,mg/kg,,200,<= 200,2026-09-16,Nadia Hussain,Within Range,
+350,78,7,72,Density @ 15C,ASTM D4052,960.1,kg/m3,,991,<= 991,2026-09-15,Hamza Raza,Within Range,
+351,78,7,72,Kinematic Viscosity @ 50C,ASTM D445,156.1,mm2/s,,180,<= 180,2026-09-17,Hamza Raza,Within Range,
+352,78,7,72,Flash Point,ASTM D93,82.8,degC,66,,>= 66,2026-09-19,Ayesha Khan,Within Range,
+353,78,7,72,Total Sulfur,ASTM D4294,3.08,wt%,,3.5,<= 3.5,2026-09-19,Imran Qureshi,Within Range,
+354,78,7,72,Pour Point,ASTM D97,9,degC,,24,<= 24,2026-09-16,Nadia Hussain,Within Range,
+355,79,18,74,Density @ 15C,ASTM D4052,960.7,kg/m3,,991,<= 991,2026-09-18,Usman Tariq,Within Range,
+356,79,18,74,Kinematic Viscosity @ 50C,ASTM D445,178.8,mm2/s,,180,<= 180,2026-09-21,Usman Tariq,Within Range,
+357,79,18,74,Flash Point,ASTM D93,83.4,degC,66,,>= 66,2026-09-20,Nadia Hussain,Within Range,Checked by supervisor
+358,79,18,74,Total Sulfur,ASTM D4294,3.75,wt%,,3.5,<= 3.5,2026-09-19,Nadia Hussain,Out of Range,Retest recommended
+359,79,18,74,Pour Point,ASTM D97,13,degC,,24,<= 24,2026-09-19,Rabia Anwar,Within Range,
+360,80,15,75,Density @ 15C,ASTM D4052,845.0,kg/m3,820,860,820 - 860,2026-09-26,Ayesha Khan,Within Range,
+361,80,15,75,Kinematic Viscosity @ 40C,ASTM D445,4.75,mm2/s,2.0,4.5,2 - 4.5,2026-09-26,Usman Tariq,Out of Range,Client notified of deviation
+362,80,15,75,Flash Point,ASTM D93,71.4,degC,54,,>= 54,2026-09-22,Sana Malik,Within Range,
+363,80,15,75,Total Sulfur,ASTM D4294,0.035,wt%,,0.05,<= 0.05,2026-09-23,Ayesha Khan,Within Range,
+364,80,15,75,Cetane Index,ASTM D4737,51.0,index,45,,>= 45,2026-09-24,Ayesha Khan,Within Range,Repeat run confirmed
+365,81,24,77,Density @ 15C,ASTM D4052,,kg/m3,775,840,775 - 840,,Rabia Anwar,Pending,
+366,81,24,77,Flash Point,ASTM D93,51.1,degC,38,,>= 38,2026-09-29,Ayesha Khan,Within Range,
+367,81,24,77,Total Sulfur,ASTM D4294,0.322,wt%,,0.3,<= 0.3,2026-09-29,Imran Qureshi,Out of Range,Retest recommended
+368,81,24,77,Smoke Point,ASTM D1322,19.0,mm,19,,>= 19,2026-09-28,Rabia Anwar,Within Range,Repeat run confirmed
+369,82,3,78,Density @ 15C,ASTM D4052,849.0,kg/m3,820,860,820 - 860,2026-10-05,Nadia Hussain,Within Range,
+370,82,3,78,Kinematic Viscosity @ 40C,ASTM D445,,mm2/s,2.0,4.5,2 - 4.5,,Hamza Raza,Pending,
+371,82,3,78,Flash Point,ASTM D93,,degC,54,,>= 54,,Nadia Hussain,Pending,
+372,82,3,78,Total Sulfur,ASTM D4294,,wt%,,0.05,<= 0.05,,Rabia Anwar,Pending,
+373,82,3,78,Cetane Index,ASTM D4737,47.6,index,45,,>= 45,2026-10-03,Ayesha Khan,Within Range,
+374,83,57,79,Density @ 15C,ASTM D4052,974.5,kg/m3,,991,<= 991,2026-10-20,Nadia Hussain,Within Range,
+375,83,57,79,Kinematic Viscosity @ 50C,ASTM D445,152.6,mm2/s,,180,<= 180,2026-10-21,Nadia Hussain,Within Range,
+376,83,57,79,Flash Point,ASTM D93,,degC,66,,>= 66,,Rabia Anwar,Pending,
+377,83,57,79,Total Sulfur,ASTM D4294,3.07,wt%,,3.5,<= 3.5,2026-10-23,Rabia Anwar,Within Range,
+378,83,57,79,Water by Distillation,ASTM D95,0.78,vol%,,1.0,<= 1,2026-10-23,Hamza Raza,Within Range,
+379,84,60,80,Density @ 15C,ASTM D4052,753.9,kg/m3,715,780,715 - 780,2026-10-27,Bilal Ahmed,Within Range,
+380,84,60,80,Distillation T90,ASTM D86,172.6,degC,,190,<= 190,2026-10-27,,Within Range,
+381,84,60,80,Total Sulfur,ASTM D4294,,wt%,,0.05,<= 0.05,,Imran Qureshi,Pending,
+382,85,38,81,Density @ 15C,ASTM D4052,,kg/m3,715,780,715 - 780,,Imran Qureshi,Pending,
+383,85,38,81,Distillation T90,ASTM D86,,degC,,190,<= 190,,Ayesha Khan,Pending,
+384,85,38,81,Total Sulfur,ASTM D4294,0.042,wt%,,0.05,<= 0.05,2026-10-29,Nadia Hussain,Within Range,
+385,86,38,81,Density @ 15C,ASTM D4052,763.5,kg/m3,715,780,715 - 780,2026-10-30,Nadia Hussain,Within Range,
+386,86,38,81,Distillation T90,ASTM D86,,degC,,190,<= 190,,Sana Malik,Pending,
+387,86,38,81,Total Sulfur,ASTM D4294,0.021,wt%,,0.05,<= 0.05,2026-10-30,,Within Range,
+388,87,1,82,Density @ 15C,ASTM D4052,733.9,kg/m3,715,780,715 - 780,2026-11-05,,Within Range,
+389,87,1,82,Distillation T90,ASTM D86,175.5,degC,,190,<= 190,2026-11-04,Hamza Raza,Within Range,
+390,87,1,82,Total Sulfur,ASTM D4294,0.031,wt%,,0.05,<= 0.05,2026-11-03,Imran Qureshi,Within Range,Repeat run confirmed
+391,88,26,83,Density @ 15C,ASTM D4052,844.0,kg/m3,820,860,820 - 860,2026-11-07,Usman Tariq,Within Range,
+392,88,26,83,Kinematic Viscosity @ 40C,ASTM D445,3.32,mm2/s,2.0,4.5,2 - 4.5,2026-11-06,Rabia Anwar,Within Range,
+393,88,26,83,Flash Point,ASTM D93,,degC,54,,>= 54,,Ayesha Khan,Pending,
+394,88,26,83,Total Sulfur,ASTM D4294,0.046,wt%,,0.05,<= 0.05,2026-11-10,Nadia Hussain,Within Range,
+395,88,26,83,Cetane Index,ASTM D4737,50.2,index,45,,>= 45,2026-11-10,Bilal Ahmed,Within Range,
+396,88,26,83,Water Content,ASTM D6304,,mg/kg,,200,<= 200,,Imran Qureshi,Pending,
+397,89,15,84,Density @ 15C,ASTM D4052,835.1,kg/m3,820,860,820 - 860,2026-11-09,Hamza Raza,Within Range,
+398,89,15,84,Kinematic Viscosity @ 40C,ASTM D445,,mm2/s,2.0,4.5,2 - 4.5,,Rabia Anwar,Pending,
+399,89,15,84,Flash Point,ASTM D93,62.4,degC,54,,>= 54,2026-11-09,Usman Tariq,Within Range,
+400,89,15,84,Total Sulfur,ASTM D4294,,wt%,,0.05,<= 0.05,,Imran Qureshi,Pending,

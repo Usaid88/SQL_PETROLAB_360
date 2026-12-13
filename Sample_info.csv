@@ -1,0 +1,97 @@
+sample_id,client_id,request_id,sample_code,product_type,received_date,sample_source,quantity_ml,sample_condition,sample_status
+1,54,1,PL-2026-0001,HSD,2026-01-06,Storage Tank,2500,Sealed,Tested
+2,30,2,PL-2026-0002,HSD,2026-01-09,Storage Tank,2500,,Tested
+3,33,3,PL-2026-0003,HSD,2026-01-12,Storage Tank,500,Sealed,Tested
+4,1,4,PL-2026-0004,PMG,2026-01-16,Tanker Truck,2000,,Tested
+5,33,5,PL-2026-0005,Kerosene,2026-01-17,Bunker Barge,2000,Sealed,Tested
+6,14,6,PL-2026-0006,Kerosene,2026-01-20,Storage Tank,1000,,Tested
+7,41,9,PL-2026-0007,Furnace Oil,2026-02-02,Tanker Truck,,Sealed,Tested
+8,47,8,PL-2026-0008,Kerosene,2026-02-03,Storage Tank,1000,Sealed,Tested
+9,9,10,PL-2026-0009,PMG,2026-02-04,Drum,1000,,Tested
+10,51,11,PL-2026-0010,HSD,2026-02-23,Pipeline,1000,Sealed,Tested
+11,27,12,PL-2026-0011,HSD,2026-02-24,Retail Outlet,1000,Sealed,Tested
+12,27,12,PL-2026-0012,HSD,2026-02-24,Retail Outlet,1000,Sealed,Tested
+13,12,13,PL-2026-0013,Furnace Oil,2026-02-25,Drum,1000,Sealed,Tested
+14,35,14,PL-2026-0014,Furnace Oil,2026-02-27,Retail Outlet,,Unsealed,Tested
+15,27,15,PL-2026-0015,HSD,2026-02-27,Bunker Barge,1000,Sealed,Tested
+16,12,16,PL-2026-0016,Furnace Oil,2026-02-27,Retail Outlet,2500,Sealed,Tested
+17,12,16,PL-2026-0017,Furnace Oil,2026-03-01,Tanker Truck,,Sealed,Tested
+18,4,17,PL-2026-0018,Furnace Oil,2026-03-19,Tanker Truck,1000,Sealed,Tested
+19,22,18,PL-2026-0019,HSD,2026-03-20,Drum,1000,,Tested
+20,8,19,PL-2026-0020,Furnace Oil,2026-03-27,Storage Tank,2500,Sealed,Tested
+21,35,20,PL-2026-0021,Furnace Oil,2026-03-29,Storage Tank,2500,Sealed,Tested
+22,44,22,PL-2026-0022,Kerosene,2026-04-05,Storage Tank,1000,Sealed,Tested
+23,29,21,PL-2026-0023,Furnace Oil,2026-04-06,Drum,2000,Sealed,Tested
+24,44,22,PL-2026-0024,Kerosene,2026-04-06,Bunker Barge,2000,,Tested
+25,44,23,PL-2026-0025,Kerosene,2026-04-15,Storage Tank,2000,Sealed,Tested
+26,5,25,PL-2026-0026,Kerosene,2026-04-18,Storage Tank,500,Sealed,Tested
+27,38,26,PL-2026-0027,Kerosene,2026-04-19,,500,Sealed,Tested
+28,55,27,PL-2026-0028,PMG,2026-04-19,Storage Tank,2500,Unsealed,Tested
+29,55,27,PL-2026-0029,PMG,2026-04-20,Retail Outlet,500,Sealed,Tested
+30,16,28,PL-2026-0030,HSD,2026-04-21,Storage Tank,2500,Sealed,Tested
+31,38,26,PL-2026-0031,Kerosene,2026-04-22,Tanker Truck,500,Sealed,Tested
+32,18,29,PL-2026-0032,Furnace Oil,2026-04-27,Drum,1000,Sealed,Tested
+33,28,30,PL-2026-0033,HSD,2026-04-28,Tanker Truck,500,Sealed,Tested
+34,28,30,PL-2026-0034,HSD,2026-04-29,Storage Tank,,Sealed,Tested
+35,23,32,PL-2026-0035,HSD,2026-05-03,Tanker Truck,2000,,Tested
+36,49,31,PL-2026-0036,HSD,2026-05-04,Retail Outlet,1000,Sealed,Tested
+37,4,33,PL-2026-0037,Furnace Oil,2026-05-13,Pipeline,500,,Tested
+38,37,35,PL-2026-0038,HSD,2026-05-15,,500,Sealed,Tested
+39,37,35,PL-2026-0039,HSD,2026-05-17,Retail Outlet,2500,Sealed,Tested
+40,20,36,PL-2026-0040,PMG,2026-05-18,Storage Tank,1000,,Tested
+41,58,37,PL-2026-0041,Furnace Oil,2026-05-20,Drum,2500,Sealed,Tested
+42,25,38,PL-2026-0042,Furnace Oil,2026-05-23,Pipeline,1000,Sealed,Tested
+43,33,39,PL-2026-0043,Kerosene,2026-05-24,Bunker Barge,1000,Sealed,Tested
+44,34,40,PL-2026-0044,Furnace Oil,2026-05-25,Drum,500,Sealed,Tested
+45,45,41,PL-2026-0045,Kerosene,2026-06-02,Bunker Barge,2000,Sealed,Tested
+46,41,42,PL-2026-0046,Furnace Oil,2026-06-03,Retail Outlet,2500,Sealed,Tested
+47,45,41,PL-2026-0047,Kerosene,2026-06-04,Drum,1000,Sealed,Tested
+48,52,43,PL-2026-0048,HSD,2026-06-06,Tanker Truck,2000,Sealed,Tested
+49,2,44,PL-2026-0049,HSD,2026-06-06,Storage Tank,2500,Unsealed,Tested
+50,11,45,PL-2026-0050,HSD,2026-06-09,Retail Outlet,1000,Sealed,Tested
+51,11,46,PL-2026-0051,HSD,2026-06-11,Tanker Truck,1000,Sealed,Tested
+52,21,47,PL-2026-0052,Furnace Oil,2026-06-20,Bunker Barge,2500,Sealed,Tested
+53,36,48,PL-2026-0053,Furnace Oil,2026-06-22,Pipeline,1000,Sealed,Tested
+54,42,49,PL-2026-0054,Furnace Oil,2026-07-03,Retail Outlet,2000,Unsealed,Tested
+55,40,50,PL-2026-0055,HSD,2026-07-05,Pipeline,1000,Unsealed,Tested
+56,36,52,PL-2026-0056,Furnace Oil,2026-07-07,,1000,Sealed,Tested
+57,60,51,PL-2026-0057,PMG,2026-07-08,Pipeline,500,Sealed,Tested
+58,46,53,PL-2026-0058,HSD,2026-07-08,Retail Outlet,1000,Sealed,Tested
+59,36,52,PL-2026-0059,Furnace Oil,2026-07-09,,2000,Unsealed,Tested
+60,46,53,PL-2026-0060,HSD,2026-07-11,Drum,2000,Sealed,Tested
+61,10,55,PL-2026-0061,HSD,2026-07-14,Storage Tank,,Sealed,Tested
+62,30,54,PL-2026-0062,PMG,2026-07-16,Pipeline,1000,Sealed,Tested
+63,20,57,PL-2026-0063,HSD,2026-07-16,Bunker Barge,2000,Unsealed,Tested
+64,32,56,PL-2026-0064,HSD,2026-07-17,Pipeline,2000,Sealed,Tested
+65,53,58,PL-2026-0065,Furnace Oil,2026-07-22,Drum,1000,Sealed,Tested
+66,45,60,PL-2026-0066,HSD,2026-07-31,Tanker Truck,,Sealed,Tested
+67,5,61,PL-2026-0067,Kerosene,2026-08-02,Tanker Truck,500,Unsealed,Tested
+68,39,62,PL-2026-0068,HSD,2026-08-12,Tanker Truck,2000,Sealed,Tested
+69,19,63,PL-2026-0069,Kerosene,2026-08-14,Storage Tank,1000,Sealed,Tested
+70,8,64,PL-2026-0070,HSD,2026-08-15,Retail Outlet,2500,Sealed,Tested
+71,48,65,PL-2026-0071,HSD,2026-08-17,Tanker Truck,2000,Sealed,Tested
+72,17,66,PL-2026-0072,Furnace Oil,2026-08-24,Retail Outlet,500,Sealed,Tested
+73,31,67,PL-2026-0073,HSD,2026-08-27,Tanker Truck,500,Sealed,Tested
+74,13,68,PL-2026-0074,Furnace Oil,2026-08-29,Drum,1000,Unsealed,Tested
+75,59,69,PL-2026-0075,Kerosene,2026-08-31,Storage Tank,500,Sealed,Tested
+76,59,70,PL-2026-0076,PMG,2026-09-06,Pipeline,2000,Sealed,Tested
+77,60,71,PL-2026-0077,HSD,2026-09-12,Bunker Barge,500,Sealed,Tested
+78,7,72,PL-2026-0078,Furnace Oil,2026-09-14,Drum,2000,Sealed,Tested
+79,18,74,PL-2026-0079,Furnace Oil,2026-09-16,Retail Outlet,500,Sealed,Tested
+80,15,75,PL-2026-0080,HSD,2026-09-21,Drum,2500,Sealed,Tested
+81,24,77,PL-2026-0081,Kerosene,2026-09-26,Drum,1000,Sealed,In Progress
+82,3,78,PL-2026-0082,HSD,2026-09-30,Storage Tank,1000,Sealed,In Progress
+83,57,79,PL-2026-0083,Furnace Oil,2026-10-19,Drum,1000,Sealed,In Progress
+84,60,80,PL-2026-0084,PMG,2026-10-26,,1000,Sealed,In Progress
+85,38,81,PL-2026-0085,PMG,2026-10-27,Pipeline,2500,Sealed,In Progress
+86,38,81,PL-2026-0086,PMG,2026-10-28,Drum,1000,Sealed,In Progress
+87,1,82,PL-2026-0087,PMG,2026-11-02,Drum,1000,Sealed,In Progress
+88,26,83,PL-2026-0088,HSD,2026-11-05,Pipeline,1000,Sealed,In Progress
+89,15,84,PL-2026-0089,HSD,2026-11-06,Pipeline,,Unsealed,In Progress
+90,50,85,PL-2026-0090,Furnace Oil,2026-11-06,Pipeline,2000,Sealed,Received
+91,50,85,PL-2026-0091,Furnace Oil,2026-11-08,Tanker Truck,2000,Sealed,Received
+92,14,86,PL-2026-0092,HSD,2026-11-09,Bunker Barge,2500,Sealed,Received
+93,10,87,PL-2026-0093,HSD,2026-11-14,Bunker Barge,,Sealed,Received
+94,15,88,PL-2026-0094,HSD,2026-11-17,Bunker Barge,1000,Sealed,Received
+95,56,89,PL-2026-0095,HSD,2026-11-21,Bunker Barge,1000,Sealed,Received
+96,43,90,PL-2026-0096,HSD,2026-11-30,Tanker Truck,,Sealed,Received
